@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+data/
+output/
+dist/
+build/
+*.log
+*.pkl
+*.pem
+*cookie*.txt
+*.mp4
+*.pdf
+!example/Night-Ride.mp4
+!example/Night-Ride.pdf
